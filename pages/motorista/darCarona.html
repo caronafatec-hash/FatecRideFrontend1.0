@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/PesquisarCarona.css">
+    <link rel="stylesheet" href="../../css/global.css">
+
+</head>
+
+<body>
+    <div class="container_pesquisaCarona">
+
+        <header>
+            <img src="../../images/logHeaderPesquisaCarona.svg" alt="" class="logo">
+            <span class="titulo_header">Fatecando</span>
+
+
+            <button onclick="mudarPagina(null,'./informacoesMotorista.html')" class="foto-usuario">
+                <img src="../../images/foto_pessoa.svg" alt="foto usuario"  class="foto-usuario-img">
+            </button>
+        </header>
+        <main>
+            <div class="containerImgMapa">
+                <h1></h1>
+                <img src="../../images/mapa.png" class ='mapa'alt="">
+            </div>
+            <div class="containerFormsPesquisaDestino">
+                <h1 class="titulo">Dar carona</h1>
+                <h2 class="subtitulo">Minha carona</h2>
+
+            <form action="" class="formsPesquisaCarona" onsubmit="event.preventDefault(); mudarPagina(null, './localizarPasageiro.html')">
+                <input type="text" placeholder="Local de partida" class="input_form" id="local_partida">
+                <input type="text" placeholder="Para onde vamos ?" class="input_form" id="local_destino">
+
+                <input type="submit"  class="custom_button" value="Pesquisar"></input>
+            </form>
+            </div>
+        </main>
+
+
+    </div>
+    <script src="../../JS/mudarPagina.js"></script>
+
+<script src="../../JS/pesquisarRota.js"></script>
+
+</body>
+
+</html>
